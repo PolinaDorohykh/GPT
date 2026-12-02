@@ -99,7 +99,6 @@ div{
     box-sizing: border-box;
     margin:20px;
 }
-
 button{
     text-align:center;
     width:100%;
@@ -176,4 +175,7 @@ img{
     height: 350px;
     border-radius: 15px;
     margin:20px;
+}
+.gofundme{
+     width:100%;
 }
