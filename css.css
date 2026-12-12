@@ -101,7 +101,8 @@ div{
 }
 button{
     text-align:center;
-    width:100%;
+    place-items:center;
+    width: 97%;
     box-sizing:border-box;
     margin:20px;
     padding:20px;
@@ -166,6 +167,7 @@ h1{
 .funding{
     width:90%;
     height:300px;
+    min-width:30%;
 }
 img{
     border-radius:15px !important;
@@ -178,4 +180,7 @@ img{
 }
 .gofundme{
      width:100%;
+}
+button{
+    width:
 }
